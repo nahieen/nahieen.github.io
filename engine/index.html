@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Nahieen Engine: smooth motion in our Windows apps</title>
+<meta name="description" content="Nahieen Engine is Nahieen Studios&#x27; own motion library, built into its Windows apps, with a Motion option in the app and a light touch on your PC." />
+<meta name="theme-color" content="#0B0D12" />
+<link rel="canonical" href="https://nahieen.github.io/engine/" />
+<link rel="icon" href="../favicon.ico" sizes="32x32" />
+<link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="../apple-touch-icon.png" />
+<meta property="og:title" content="Nahieen Engine: smooth motion in our Windows apps" />
+<meta property="og:description" content="Nahieen Engine is Nahieen Studios&#x27; own motion library, built into its Windows apps, with a Motion option in the app and a light touch on your PC." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://nahieen.github.io/engine/" />
+<meta property="og:site_name" content="Nahieen Studios" />
+<meta property="og:image" content="https://nahieen.github.io/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://nahieen.github.io/#org","name":"Nahieen Studios","url":"https://nahieen.github.io/","logo":"https://nahieen.github.io/logo.png","email":"nahieenstudios@gmail.com"},{"@type":"WebPage","name":"Nahieen Engine","url":"https://nahieen.github.io/engine/","isPartOf":{"@id":"https://nahieen.github.io/#site"}}]}</script>
+<script>document.documentElement.className="js"+(matchMedia("(prefers-reduced-motion: reduce)").matches?"":" motion")</script>
+<link rel="stylesheet" href="../assets/site.css" />
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="../" aria-label="Nahieen Studios home"><img src="../assets/logo.svg" alt="" width="42" height="42" /><span><b>nahieen</b><span>STUDIOS</span></span></a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="siteNav">Menu</button>
+    <nav id="siteNav" aria-label="Site"><a href="../apps/">Apps</a><a href="../engine/" aria-current="page">Nahieen Engine</a><a href="../#custom">Custom apps</a><a href="../#support">Support</a><a class="hire" href="https://www.fiverr.com/nahieen_stu/build-a-custom-offline-windows-desktop-app-or-tool" target="_blank" rel="noopener">Hire us on Fiverr&nbsp;<svg class="ext" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 2H10v6.5M10 2 2 10"/></svg></a></nav>
+  </div>
+</header>
+<main id="main">
+<div class="eng-hero">
+  <div class="wrap">
+    <div class="trail" aria-hidden="true"><img src="../assets/logo.svg" alt="" width="148" height="148" style="--at:0;--o:0.06;--n:0" /><img src="../assets/logo.svg" alt="" width="148" height="148" style="--at:0.34;--o:0.12;--n:1" /><img src="../assets/logo.svg" alt="" width="148" height="148" style="--at:0.62;--o:0.22;--n:2" /><img src="../assets/logo.svg" alt="" width="148" height="148" style="--at:0.84;--o:0.4;--n:3" /><img src="../assets/logo.svg" alt="" width="148" height="148" style="--at:1;--o:1;--n:4" /></div>
+    <h1>Nahieen Engine</h1>
+    <p>Our own motion library, built into our Windows apps. It's what makes them move smoothly.</p>
+  </div>
+</div>
+<section aria-labelledby="what">
+  <div class="wrap">
+    <h2 class="sr" id="what">What it does for you</h2>
+    <div class="points">
+      <div><h3>You control it in the app</h3><p>Each app with the Engine has its own Motion option. It's on by default, and you can switch it off.</p></div>
+      <div><h3>It doesn't need a Windows setting</h3><p>Windows has a setting for animation effects. The Engine doesn't rely on it, so motion stays smooth either way.</p></div>
+      <div><h3>It's built to stay light</h3><p>We made it to go easy on your processor, graphics card, memory and start-up time.</p></div>
+    </div>
+  </div>
+</section>
+<section class="try js-only" aria-labelledby="try">
+  <div class="wrap">
+    <h2 id="try">See what motion does</h2>
+    <p class="lead">Shuffle the icons and follow one with your eyes. Then switch Motion off and shuffle again.</p>
+    <div class="stage">
+      <div class="tiles" id="tiles"><img src="../assets/icons/screen-off.webp" alt="Screen Off" width="112" height="112" /><img src="../assets/icons/crosshair-overlay.webp" alt="CrosshairOverlay" width="112" height="112" /><img src="../assets/icons/aurio.webp" alt="Aurio" width="112" height="112" /><img src="../assets/icons/motiondesk.webp" alt="MotionDesk" width="112" height="112" /></div>
+      <div class="bar"><button class="switch" id="motionSwitch" type="button" role="switch" aria-checked="true"><i aria-hidden="true"></i>Motion</button><button class="btn btn-primary" id="shuffle" type="button">Shuffle the icons</button></div>
+    </div>
+    <p class="fine">This is a small demo made for this page. It isn't the Engine itself, which only runs inside our Windows apps.</p>
+    <p class="fine" id="calmNote" hidden>Your device asks for less motion, so this starts switched off.</p>
+  </div>
+</section>
+<section aria-labelledby="where">
+  <div class="wrap next">
+    <div><h2 id="where">Where to find it</h2><p>We're adding it app by app, through normal Microsoft Store updates. Every app is free to download.</p></div>
+    <a class="btn btn-primary" href="../#apps">See the apps</a>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="help" id="support">
+      <div><h2>Need help, or got an app idea?</h2>
+      <p>Email <a href="mailto:nahieenstudios@gmail.com">nahieenstudios@gmail.com</a>. If something broke, tell us which app and what happened.</p></div>
+      <div class="acts"><a class="btn btn-primary" href="mailto:nahieenstudios@gmail.com">Email us</a><button class="btn btn-ghost js-only" id="copyEmail" type="button">Copy the address</button></div>
+    </div>
+    <div class="foot">
+      <a class="brand" href="../" aria-label="Nahieen Studios home"><img src="../assets/logo.svg" alt="" width="38" height="38" /><span><b>nahieen</b><span>STUDIOS</span></span></a>
+      <nav aria-label="Footer"><a href="../apps/">All 24 apps</a><a href="../engine/">Nahieen Engine</a><a href="../#privacy">Privacy policy</a><a href="https://www.fiverr.com/nahieen_stu/build-a-custom-offline-windows-desktop-app-or-tool" target="_blank" rel="noopener">Fiverr</a></nav>
+    </div>
+    <p class="legal">© 2026 Nahieen Studios.</p>
+  </div>
+</footer>
+<script src="../assets/site.js"></script>
+</body>
+</html>
