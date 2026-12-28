@@ -171,18 +171,3 @@ footer{border-top:1px solid var(--line-soft);background:var(--band);padding:48px
 
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
 .after{margin-top:14px;font-size:16px;color:var(--text-2)} .after[hidden]{display:none} .after a{text-decoration:underline}
-
-/* guides: one readable column */
-.guide{max-width:760px} .guide h1{font-size:clamp(34px,4.6vw,54px);line-height:1.05;margin-top:24px}
-.guide .crumbs{font-size:15px;color:var(--text-3)}
-.guide .lede{font-size:19px;color:var(--text-2);margin-top:20px}
-.guide h2{font-size:clamp(24px,3vw,32px);line-height:1.15;margin-top:56px} .guide h3{font-size:19px;margin-top:24px}
-.guide p,.guide li{font-size:17px;color:var(--text-2)} .guide h2+p,.guide h3+p{margin-top:12px} .guide p+p{margin-top:14px} .guide b{color:var(--text)}
-.guide ol{margin:16px 0 0;padding-left:26px} .guide ol li{padding:5px 0 5px 4px} .guide ol li::marker{color:var(--accent);font-weight:600}
-.guide .note{margin-top:20px;padding:4px 0 4px 18px;border-left:3px solid #33406A}
-.guide kbd{display:inline-block;padding:1px 8px;border:1px solid #33406A;border-radius:6px;background:var(--surface-3);color:var(--text);font:600 15px/1.5 "Segoe UI",system-ui,sans-serif}
-.pick{list-style:none;margin:32px 0 0;padding:0;display:grid;gap:10px}
-.pick a{display:block;min-height:48px;padding:14px 18px;border:1px solid var(--line);border-radius:14px;background:var(--surface);text-decoration:none;color:var(--text-2);transition:border-color .15s} .pick a:hover{border-color:var(--accent)} .pick b{display:block;font:600 18px/1.3 var(--head)}
-.ours{margin-top:56px;padding:28px;border:1px solid var(--line);border-radius:24px;background:var(--surface)} .ours h2#app{margin-top:0} .ours .shot{margin-top:24px} .ours .btn{margin-top:24px}
-.more-guide{margin:0 0 28px;color:var(--text-2);font-size:17px} .more-guide a{display:inline-flex;align-items:center;min-height:48px}
-@media (max-width:600px){.guide h2{margin-top:44px}.ours{padding:20px 16px;border-radius:20px;margin-top:44px}.ours .btn{width:100%}}
